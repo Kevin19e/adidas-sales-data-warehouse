@@ -73,12 +73,6 @@ adidas-sales-data-warehouse/
 
 ---
 
-## 🖼 Architecture Diagram
-
-![Schema](images/schema-diagram.png)
-
----
-
 ## 🚀 Future Improvements
 
 - Add real-time data pipeline  
